@@ -1,4 +1,10 @@
-# 净心派单台 · Jingxin Dispatch Panel
+# Superseded preview
+
+社区版已迁移到 [Topology Dispatch](https://github.com/heartInsert/topology-dispatch)。请从新仓库获取通用版本。
+
+The community release has moved to [Topology Dispatch](https://github.com/heartInsert/topology-dispatch).
+
+## Archived preview documentation
 
 一个只读 Orca 侧栏插件，用本地调度快照查看主机槽、横向执行 DAG 和待派队列。
 
